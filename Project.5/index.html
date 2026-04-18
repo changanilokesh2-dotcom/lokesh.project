@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Data Collection Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">Student Data Collection Form</h1>
+    <p class="subtitle">
+        Please fill all the details carefully. 
+        <em>All fields are mandatory.</em>
+    </p>
+
+    <form>
+
+        <!-- Personal Info -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:
+                <input type="text" placeholder="Enter your full name" required>
+            </label><br><br>
+
+            <label>Email:
+                <input type="email" placeholder="Enter your email" required>
+            </label><br><br>
+
+            <label>Password:
+                <input type="password" placeholder="Enter password" required>
+            </label><br><br>
+
+            <label>Age:
+                <input type="number" required>
+            </label><br><br>
+
+            <label>Date of Birth:
+                <input type="date">
+            </label><br><br>
+
+            <label>Upload Photo:
+                <input type="file">
+            </label>
+
+        </fieldset>
+
+        <!-- Academic Info -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <p>Branch:
+                <input type="radio" name="branch"> BCA
+                <input type="radio" name="branch"> B.Tech
+            </p>
+
+            <p>Skills:
+                <input type="checkbox"> HTML
+                <input type="checkbox"> CSS
+                <input type="checkbox"> JavaScript
+                <input type="checkbox"> Python
+            </p>
+
+            <label>Select Year:
+                <select>
+                    <option>--Select Year--</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+            </label><br><br>
+
+            <label>Portfolio URL:
+                <input type="url" placeholder="https://example.com">
+            </label><br><br>
+
+            <label>Study Time:
+                <input type="time">
+            </label><br><br>
+
+            <label>Preferred Week:
+                <input type="week">
+            </label><br><br>
+
+            <label>Preferred Month:
+                <input type="month">
+            </label><br><br>
+
+            <label>Date & Time of Admission:
+                <input type="datetime-local">
+            </label>
+
+        </fieldset>
+
+        <!-- Feedback -->
+        <fieldset>
+            <legend>Feedback Section</legend>
+
+            <label>Rate Your HTML Knowledge (0-10):
+                <input type="range" min="0" max="10">
+            </label><br><br>
+
+            <label>Write Your Feedback:</label><br>
+            <textarea rows="4" cols="40" placeholder="Write your feedback here..."></textarea>
+
+            <p class="note"><mark>Note:</mark> Range is between 0 to 10.</p>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+    <p class="footer">
+        Thank you for registering! <em>We will contact you soon.</em>
+    </p>
+
+</body>
+</html>
